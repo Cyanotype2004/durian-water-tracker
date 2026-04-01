@@ -11,8 +11,7 @@ function WateringLog() {
   const [formData, setFormData] = useState({ date: '', duration: '', zone: 'โซน A', notes: '' });
   const [editId, setEditId] = useState(null);
 
-  const API_URL = 'http://localhost:5000/api/watering';
-
+  const API_URL = 'https://durian-water-tracker.onrender.com/api/watering';
   useEffect(() => {
     fetchRecords();
   }, []);

@@ -18,7 +18,7 @@ function Report() {
   // 📌 State สำหรับเก็บค่าสรุป (Summary)
   const [summary, setSummary] = useState({ totalPeriodDuration: 0, peakLabel: '-', peakValue: 0 });
 
-  const API_URL = 'http://localhost:5000/api/watering';
+  const API_URL = 'https://durian-water-tracker.onrender.com/api/watering';
 
   useEffect(() => {
     const fetchRecords = async () => {
